@@ -9,7 +9,7 @@ Hopwise places a spiking neural network on a many-core chip so that its messages
 *A pruned seizure network, first with the simple rule, then round by round with the hop-aware loop. The thicker a line,
 the more messages cross it.*
 
-**Live app:** not online yet. The steps are in [docs/deploy.md](docs/deploy.md).
+**Live app:** https://hopwise.streamlit.app
 
 ## Try it
 
