@@ -1,0 +1,74 @@
+/* Small corrections on top of the Streamlit theme in .streamlit/config.toml */
+
+.stMainBlockContainer { max-width: 1280px; padding: 4.6rem 2.5rem 4rem; }
+.stApp h1 { letter-spacing: -0.01em; line-height: 1.2; padding: 0 0 8px; }
+[data-testid="stHeading"] { padding-bottom: 6px; }
+.stApp h2 { padding: 26px 0 4px; }
+.stApp h3 { padding: 6px 0 0; }
+.stApp p, .stApp li { max-width: 78ch; }
+.stMainMenu, .stAppDeployButton, footer { display: none; }
+
+/* links between pages should look like links */
+.stMain [data-testid="stPageLink"] a { padding: 0; background: none; }
+.stMain [data-testid="stPageLink"] a p { color: #0072b2; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.stMain [data-testid="stPageLink"] a:hover p { text-decoration-thickness: 2px; }
+
+/* text sizes for the few places that need them */
+.lead { font-size: 19px; line-height: 1.45; margin: 0; max-width: 66ch; }
+.quiet { color: #5b6472; font-size: 14.5px; line-height: 1.5; margin: 0; max-width: 78ch; }
+.verdict { font-size: 21px; line-height: 1.35; font-weight: 650; margin: 0; max-width: 62ch; }
+.invite { text-align: center; }
+.invite p { margin-inline: auto; }
+.label { font-size: 14px; margin: 0; }
+.simulated { color: #5b6472; font-size: 14.5px; margin: 0; }
+.mono { font-family: "JetBrains Mono", monospace; }
+
+/* the title of a chip on the Home page */
+.chip-title { display: flex; justify-content: space-between; align-items: baseline; font-size: 18px; font-weight: 700;
+              max-width: 348px; margin: 0 auto; }
+.chip-title span { font: 500 15px "JetBrains Mono", monospace; }
+
+/* a result with a large number */
+.finding b { display: block; font: 600 34px/1.15 "JetBrains Mono", monospace; letter-spacing: -0.03em; margin-bottom: 4px; }
+.finding p { margin: 0; line-height: 1.45; }
+
+/* before and after, on the Map page */
+.numbers { display: grid; gap: 16px; }
+.numbers h4 { margin: 0; padding: 0; font-size: 15px; font-weight: 700; }
+.numbers .change { font: 600 22px/1.25 "JetBrains Mono", monospace; letter-spacing: -0.03em; white-space: nowrap; }
+.numbers .change i { font-style: normal; font-weight: 400; color: #5b6472; padding: 0 7px; }
+.numbers .main .change { font-size: 27px; }
+.numbers .change.long, .numbers .main .change.long { font-size: 19px; white-space: normal; }
+.numbers .small .change { font-size: 16px; font-weight: 500; }
+.numbers .unit { color: #5b6472; font-size: 14px; line-height: 1.35; }
+.numbers .less { font-weight: 700; color: #0072b2; }
+.numbers .checked { border-top: 1px solid #ddd6c7; padding-top: 12px; }
+.numbers .checked b::before { content: "✓"; display: inline-block; margin-right: 7px; color: #0072b2; font-weight: 800; }
+
+/* the bars that explain the 73 % */
+.steps { display: grid; grid-template-columns: minmax(150px, 290px) 1fr; gap: 10px 18px; align-items: center; margin: 6px 0; }
+.steps .track { display: flex; align-items: center; gap: 9px; }
+.steps .bar { height: 22px; border-radius: 0 4px 4px 0; }
+.steps b { font: 600 17px "JetBrains Mono", monospace; }
+
+/* tables */
+.table { overflow-x: auto; }
+.table table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.table th { text-align: left; color: #5b6472; font-weight: 600; font-size: 14px; vertical-align: bottom; }
+.table th, .table td { padding: 8px 18px 8px 0; border-bottom: 1px solid #ddd6c7; }
+.table tr:last-child td { border-bottom: 0; }
+.table .number { text-align: right; white-space: nowrap; }
+.table .note { color: #5b6472; }
+.table td.number { font: 500 14px "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
+.table th:first-child, .table td:first-child { padding-left: 10px; }
+.table tr.mark td { font-weight: 700; background: #e4eef4; }
+
+.formula { font: 500 18px "JetBrains Mono", monospace; margin: 2px 0; }
+
+@media (max-width: 640px) {
+  .table .words { min-width: 215px; }
+  .stMainBlockContainer { padding: 4.2rem 1rem 3rem; }
+  .stApp h1 { font-size: 27px; }
+  .steps { grid-template-columns: 1fr; gap: 3px; }
+  .steps .track { margin-bottom: 10px; }
+}

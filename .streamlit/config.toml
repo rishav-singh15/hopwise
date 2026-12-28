@@ -1,0 +1,37 @@
+[theme]
+base = "light"
+primaryColor = "#0072B2"
+backgroundColor = "#F7F4EE"
+secondaryBackgroundColor = "#FFFDF9"
+textColor = "#1F2937"
+linkColor = "#0072B2"
+borderColor = "#DDD6C7"
+showWidgetBorder = true
+baseRadius = "8px"
+baseFontSize = 16
+font = "Nunito, sans-serif"
+headingFont = "Nunito, sans-serif"
+codeFont = "'JetBrains Mono', monospace"
+headingFontSizes = ["34px", "24px", "19px", "17px", "16px", "16px"]
+headingFontWeights = [750, 750, 700, 700, 700, 700]
+
+[[theme.fontFaces]]
+family = "Nunito"
+url = "app/static/fonts/nunito.woff2"
+weight = "200 1000"
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono.woff2"
+weight = "100 800"
+
+[server]
+enableStaticServing = true
+maxUploadSize = 50
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

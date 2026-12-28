@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Never commit: files that can run code when opened, and raw inputs from Drive
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+windows_*.npy
+networks/
+networks.zip
+
+# Editor and system
+.DS_Store
+.idea/
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml

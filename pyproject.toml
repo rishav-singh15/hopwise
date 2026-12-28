@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hopwise"
+version = "1.0.0"
+description = "Places a spiking neural network on a many-core chip so that its messages travel less"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rishav Singh" }]
+dependencies = ["numpy>=1.26", "numba>=0.60", "mtkahypar>=1.5"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.58", "pandas>=2.2", "altair>=5"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hopwise = "hopwise.cli:main"
+
+[project.urls]
+Source = "https://github.com/rishav-singh15/hopwise"
+Research = "https://github.com/rishav-singh15/snn-mapping-study"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "scripts", "app"]
+addopts = "-m 'not study'"
+markers = ["study: needs the saved notebook 14 networks and takes several minutes, run by hand before a release"]
+filterwarnings = ["ignore::DeprecationWarning"]

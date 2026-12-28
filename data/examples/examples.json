@@ -1,0 +1,69 @@
+[
+ {
+  "id": "seizure_90",
+  "patient": "chb14",
+  "seed": 44,
+  "sparsity": 0.9,
+  "input": "step",
+  "study_inputs": [
+   "step",
+   "chip"
+  ],
+  "data": "CHB-MIT Scalp EEG Database, Open Data Commons Attribution License v1.0"
+ },
+ {
+  "id": "seizure_dense",
+  "patient": "chb14",
+  "seed": 44,
+  "sparsity": 0.0,
+  "input": "step",
+  "study_inputs": [
+   "step",
+   "chip"
+  ],
+  "data": "CHB-MIT Scalp EEG Database, Open Data Commons Attribution License v1.0"
+ },
+ {
+  "id": "seizure_95",
+  "patient": "chb14",
+  "seed": 44,
+  "sparsity": 0.95,
+  "input": "step",
+  "study_inputs": [
+   "step",
+   "chip"
+  ],
+  "data": "CHB-MIT Scalp EEG Database, Open Data Commons Attribution License v1.0"
+ },
+ {
+  "id": "motor_medium",
+  "patient": null,
+  "seed": 42,
+  "sparsity": 0.0,
+  "input": "chip",
+  "study_inputs": [
+   "chip"
+  ],
+  "data": "BNCI 2014-001 (BCI Competition IV, data set 2a), CC BY-ND 4.0"
+ },
+ {
+  "id": "seizure_tiny",
+  "patient": "chb01",
+  "seed": 42,
+  "sparsity": 0.0,
+  "input": "step",
+  "study_inputs": [
+   "chip"
+  ],
+  "data": "CHB-MIT Scalp EEG Database, Open Data Commons Attribution License v1.0"
+ },
+ {
+  "id": "seizure_change",
+  "patient": "chb01",
+  "seed": 43,
+  "sparsity": 0.9,
+  "input": "change",
+  "study_inputs": [],
+  "data": "CHB-MIT Scalp EEG Database, Open Data Commons Attribution License v1.0"
+ }
+]
